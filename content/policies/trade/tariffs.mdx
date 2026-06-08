@@ -1,0 +1,206 @@
+---
+title: "Tariffs & Trade Policy"
+category: "trade"
+categoryLabel: "Trade & Tariffs"
+tldr: "Tariffs are taxes on imported goods. They protect some American jobs, but raise prices for consumers and often trigger retaliation that hurts U.S. exporters. The evidence shows they cost more than they save."
+lastUpdated: "2026-01-15"
+owner: "@project2029"
+tags: ["tariffs", "trade", "economy", "manufacturing"]
+status: "published"
+featuredStat: "$1,277"
+featuredStatLabel: "Average annual cost per U.S. household from 2018–2019 tariffs (Peterson Institute, 2020)"
+sources:
+  - title: "The Return of the Tariff Man"
+    url: "https://www.piie.com/publications/working-papers/return-tariff-man"
+    publisher: "Peterson Institute for International Economics"
+    year: 2020
+    credibility: "high"
+  - title: "The Impact of the 2018 Tariffs on Prices and Welfare"
+    url: "https://www.nber.org/papers/w25672"
+    publisher: "National Bureau of Economic Research"
+    year: 2019
+    credibility: "high"
+  - title: "Trade Policy Under President Trump"
+    url: "https://www.brookings.edu/research/trump-tariffs/"
+    publisher: "Brookings Institution"
+    year: 2020
+    credibility: "high"
+---
+
+import ReadingLevelTabs from '@/components/ReadingLevelTabs'
+import { PolicyBarChart, PolicyAreaChart } from '@/components/charts/PolicyChart'
+import { ComparisonChart } from '@/components/charts/ComparisonChart'
+import { MetricRow } from '@/components/charts/MetricRow'
+import { Callout, KeyFinding } from '@/components/mdx/MDXComponents'
+
+<ReadingLevelTabs
+  voter={<>
+
+<MetricRow
+  eyebrow="What the 2018–2019 tariffs actually did"
+  metrics={[
+    { value: "$1,277", label: "Added to your household bill, every year", context: "Peterson Institute for International Economics, 2020", trend: "down", trendLabel: "Higher costs" },
+    { value: "$28B", label: "Paid in farm bailouts after China hit back", context: "USDA Market Facilitation Program, 2018–2019", trend: "down", trendLabel: "Taxpayer cost" },
+    { value: "140K", label: "Steel jobs protected by tariffs", context: "vs. 6.5 million workers in steel-consuming industries who faced higher costs", trend: "neutral", trendLabel: "vs. 6.5M hurt" }
+  ]}
+/>
+
+## What's a tariff?
+
+A tariff is just a tax. When an American company buys something made in another country (say, steel from China or cars from Mexico), the U.S. government charges them extra money to bring it in. That extra charge is the tariff.
+
+The idea is to make foreign goods more expensive so American-made goods look like a better deal, helping American factories and workers compete.
+
+## Does it work?
+
+Sort of. There's a catch.
+
+Yes, some American factories benefit. If Chinese steel gets taxed heavily, American steel makers can charge more and stay in business. Real workers keep real jobs.
+
+But here's the problem: **you pay for it**. That tax gets passed down. The company that imported the steel now pays more, so they charge more for whatever they make. All of it gets more expensive. Your refrigerator, your car, your appliances.
+
+<ComparisonChart
+  title="Who actually paid for the tariffs"
+  data={[
+    { label: "Avg. U.S. household", value: 1277, highlight: true },
+    { label: "Steel jobs protected", value: 140000, highlight: false },
+    { label: "Mfg. jobs exposed", value: 6500000, highlight: false },
+  ]}
+  note="Annual household cost in dollars. Jobs figures represent approximate employment scale. Sources: PIIE (2020), Bureau of Labor Statistics."
+/>
+
+## What about when other countries fight back?
+
+That's where it gets worse. When the U.S. taxes Chinese goods, China taxes American goods right back, and they know who to target: farmers. American soybean and pork farmers got hit hard in 2018–2019, and the government had to pay out $28 billion in farm bailouts.
+
+<ComparisonChart
+  title="U.S. soybean exports to China — before and after tariffs"
+  data={[
+    { label: "2017 (pre-tariff)", value: 62, highlight: false },
+    { label: "2019 (peak tariff)", value: 16, highlight: true },
+  ]}
+  suffix="%"
+  note="China's share of U.S. soybean exports collapsed from 62% to 16% and did not fully recover. American Soybean Association."
+  source={{ title: "American Soybean Association", url: "https://soygrowers.com" }}
+/>
+
+## The short version
+
+Tariffs protect some workers but hurt more people than they help. The math almost never works out in America's favor.
+
+  </>}
+  policy={<>
+
+## The Economic Mechanism
+
+Tariffs operate as import taxes that shift the domestic supply curve for a good, raising the domestic price to a new equilibrium above the world price plus transport costs. This creates four distributional effects:
+
+1. **Producer surplus gain**: Domestic producers of the protected good receive higher prices
+2. **Consumer surplus loss**: Domestic consumers pay more for both imports and domestically-produced substitutes
+3. **Government revenue**: Collected as tariff revenue (transferred, not destroyed)
+4. **Deadweight loss**: The net welfare destruction from distorted production and consumption decisions
+
+In a standard small-open-economy model, the consumer surplus loss always exceeds the producer surplus gain plus tariff revenue, producing unambiguous net welfare loss.
+
+<PolicyBarChart
+  title="2018 Section 301 Tariff Impact by Industry Sector"
+  yLabel="Annual consumer cost ($ billions)"
+  data={[
+    { sector: "Steel/Al", cost: 6.2 },
+    { sector: "Consumer goods", cost: 14.8 },
+    { sector: "Machinery", cost: 9.1 },
+    { sector: "Electronics", cost: 11.3 },
+    { sector: "Agriculture", cost: 4.7 },
+  ]}
+  xKey="sector"
+  bars={[{ key: "cost", color: "#3b82f6", label: "Cost ($B)" }]}
+  source={{ title: "PIIE Working Paper 2020-01", url: "https://www.piie.com" }}
+/>
+
+## Terms of Trade Argument
+
+The one legitimate theoretical case for tariffs at national scale is the "terms of trade" argument: a country large enough to affect world prices can shift those prices in its favor by restricting imports (essentially acting as a monopsonist). The U.S. does have enough import volume in some sectors to exercise this power. Three conditions make it work:
+
+- The other country doesn't retaliate
+- U.S. import demand in that sector is inelastic
+- The 2018–2019 tariffs on China met neither condition: near-complete price pass-through to U.S. consumers, with minimal terms-of-trade gains (Fajgelbaum et al., 2020)
+
+## Retaliation and the Agricultural Cost
+
+The 2018–2019 trade war with China cost U.S. agricultural exporters an estimated **$27 billion in lost sales** as China shifted soybean and pork purchases to Brazil and Argentina. The subsequent government bailout program (Market Facilitation Program) paid $28B to farmers, effectively having taxpayers absorb the tariff's collateral damage.
+
+<KeyFinding>
+  American Soybean Association studies found that China's market share of U.S. soybean exports fell from 62% (2017) to 16% (2019), a structural shift that persisted even after tariff resolution.
+</KeyFinding>
+
+## Employment Math
+
+The steel tariffs are the prototypical case. Steel employment in the U.S. is roughly 140,000 workers. Steel-consuming industries (auto, construction, manufacturing) employ approximately **6.5 million workers**. A tariff that helps 140k by raising input costs for 6.5M is a difficult distributional trade to justify on aggregate welfare grounds.
+
+  </>}
+  academic={<>
+
+## Theoretical Framework
+
+The welfare economics of tariffs derive from the standard Heckscher-Ohlin framework modified for imperfect competition. In a competitive small-open-economy model, a tariff of rate *t* on an imported good generates:
+
+- **Consumer surplus loss**: ∫[P_w to P_w+t] D(P) dP
+- **Producer surplus gain**: ∫[P_w to P_w+t] S(P) dP  
+- **Government revenue**: t · M(P_w+t)
+- **Net welfare**: Revenue + PS gain − CS loss is negative always for competitive markets
+
+The deadweight loss has two components: (1) production distortion: domestic producers expand output along the supply curve above marginal cost at world prices; (2) consumption distortion: consumers reduce consumption below the competitive optimum.
+
+## Empirical Identification Challenges
+
+Identifying the causal effect of tariffs on domestic prices is complicated by:
+
+**Incomplete pass-through**: If foreign exporters absorb part of the tariff (pricing-to-market), domestic prices rise by less than the full tariff amount. Fajgelbaum et al. (2020) and Amiti et al. (2019) both find near-complete pass-through for the 2018 Section 301 tariffs on China, but results vary by product category and degree of market concentration.
+
+**Domestic substitution**: Following tariff imposition, buyers may switch to third-country suppliers, which can attenuate domestic price effects while generating trade diversion rather than trade creation. Trade creation is welfare-positive; diversion is not.
+
+**General equilibrium effects**: Partial equilibrium estimates miss exchange rate responses (tariffs can appreciate the currency, partially offsetting price effects), factor reallocation across sectors, and demand-side multiplier effects.
+
+## Key Empirical Results: 2018–2019 U.S.–China Trade War
+
+Three landmark papers establish the empirical record:
+
+**Fajgelbaum et al. (2020)**, "The Return to Protectionism" (*Quarterly Journal of Economics*): Using detailed product-level price and trade data, find that import prices in the U.S. rose nearly 1:1 with the tariff; Chinese exporters did not absorb costs. Real income fell by $1.4 billion per month at the peak. Protected domestic producers and the federal government captured tariff revenue. U.S. consumers and firms using imported inputs paid for it.
+
+**Amiti et al. (2019)**, "The Impact of the 2018 Tariffs on Prices and Welfare" (*Journal of Economic Perspectives*): Estimates complete pass-through to domestic prices with U.S. tariff revenue offset almost entirely by consumer welfare losses, netting a welfare loss of $16 billion annually at peak tariff levels.
+
+**Cavallo et al. (2021)**, "Tariff Pass-Through at the Border and at the Store" (*American Economic Review: Insights*): Granular retail scanner data confirms pass-through is higher for goods with few domestic substitutes and lower for goods where importers compete with domestic producers on price.
+
+<PolicyAreaChart
+  title="U.S.–China Trade Volume: Pre- and Post-2018 Tariffs"
+  yLabel="Goods imports from China (USD billions, monthly)"
+  data={[
+    { month: "Jan 2017", imports: 38 },
+    { month: "Jul 2017", imports: 42 },
+    { month: "Jan 2018", imports: 40 },
+    { month: "Jul 2018", imports: 48 },
+    { month: "Jan 2019", imports: 34 },
+    { month: "Jul 2019", imports: 31 },
+    { month: "Jan 2020", imports: 28 },
+    { month: "Jul 2020", imports: 39 },
+  ]}
+  xKey="month"
+  areas={[{ key: "imports", color: "#3b82f6", label: "Monthly imports ($B)" }]}
+  referenceLine={{ y: 40, label: "Pre-tariff avg" }}
+  source={{ title: "U.S. Census Bureau Trade Data", url: "https://census.gov/foreign-trade" }}
+/>
+
+## Political Economy Considerations
+
+The persistence of tariffs despite negative aggregate welfare effects is well-explained by the Stigler-Peltzman regulatory capture model and Olson's logic of collective action. Protected industries have concentrated, observable benefits and strong lobbying incentives; diffuse consumer losses are individually small and difficult to attribute to tariff policy. This asymmetry systematically produces over-protection in democracies regardless of the sign of aggregate welfare effects.
+
+Grossman and Helpman's (1994) "Protection for Sale" model provides the canonical formalization: equilibrium trade policy maximizes a weighted sum of government revenue and industry lobby contributions, generating tariff rates as a function of industry import penetration and lobby organization capacity.
+
+## Open Questions in the Literature
+
+1. **Dynamic effects**: Short-run costs are well-identified; long-run effects on investment, industry structure, and innovation remain contested
+2. **Strategic trade policy**: Whether China-specific tariffs can generate durable supply-chain reshoring vs. third-country rerouting (Vietnam, Mexico routing of Chinese goods)
+3. **National security carve-outs**: Economic welfare models may systematically underweight legitimate national security concerns in semiconductor and defense-adjacent industries
+
+  </>}
+/>

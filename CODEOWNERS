@@ -1,0 +1,30 @@
+# Project 2029 — Section Ownership
+# Format: [path pattern] @[github-username]
+#
+# These users must approve PRs touching files in their sections.
+# To claim a section, open a PR adding your handle here.
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owner (fallback for anything not covered below)
+* @YOUR_GITHUB_HANDLE
+
+# Trade & Tariffs
+content/policies/trade/ @YOUR_GITHUB_HANDLE
+
+# Fiscal Policy
+content/policies/fiscal/ @YOUR_GITHUB_HANDLE
+
+# Healthcare
+content/policies/healthcare/ @YOUR_GITHUB_HANDLE
+
+# Housing
+content/policies/housing/ @YOUR_GITHUB_HANDLE
+
+# Climate & Energy
+content/policies/climate/ @YOUR_GITHUB_HANDLE
+
+# Labor & Employment
+content/policies/labor/ @YOUR_GITHUB_HANDLE
+
+# Immigration
+content/policies/immigration/ @YOUR_GITHUB_HANDLE

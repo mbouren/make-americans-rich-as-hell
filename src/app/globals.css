@@ -2,7 +2,11 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #111827;
+  --muted: #6b7280;
+  --muted-bg: #f9fafb;
+  --border: #e5e7eb;
+  --accent: #2563eb;
 }
 
 @theme inline {
@@ -10,17 +14,91 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: var(--font-source-serif);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Editorial prose — Source Serif 4 for body copy */
+.prose {
+  font-family: var(--font-source-serif), Georgia, serif;
+}
+
+.prose h2 {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+  letter-spacing: -0.01em;
+  scroll-margin-top: 5rem;
+}
+
+.prose h3 {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.prose p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  margin-bottom: 1.35rem;
+  color: #374151;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.prose li {
+  line-height: 1.8;
+  margin-bottom: 0.4rem;
+  color: #374151;
+}
+
+.prose strong {
+  color: #111827;
+  font-weight: 700;
+}
+
+.prose blockquote {
+  border-left: 2px solid #d1d5db;
+  padding-left: 1.25rem;
+  margin-left: 0;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.prose a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-decoration-color: #bfdbfe;
+  text-underline-offset: 3px;
+}
+
+.prose a:hover {
+  text-decoration-color: #2563eb;
+}
+
+.prose code {
+  font-family: var(--font-geist-mono), monospace;
+  background: #f3f4f6;
+  padding: 0.15em 0.4em;
+  border-radius: 3px;
+  font-size: 0.85em;
+  color: #1f2937;
+}
+
+html {
+  scroll-behavior: smooth;
 }
